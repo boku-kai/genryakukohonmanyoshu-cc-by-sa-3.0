@@ -1,0 +1,24 @@
+{
+ "id": "w114",
+ "repo": "genryakukohonmanyoshu-cc-by-sa-3.0",
+ "repository": "https://github.com/boku-kai/genryakukohonmanyoshu-cc-by-sa-3.0",
+ "title": "元暦校本万葉集",
+ "writer": "",
+ "script": "仮名・漢字",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Genryaku_Manyosyu.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "",
+  "credit": ""
+ }
+}
